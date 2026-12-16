@@ -1,0 +1,31 @@
+﻿id,fraga,facit,dokument,avsnitt
+1,Hur många semesterdagar har en tillsvidareanställd?,30 dagar,semesterpolicy.md,Antal dagar
+2,När ska huvudsemestern senast sökas?,Senast 1 april,semesterpolicy.md,Ansökan
+3,Hur lång sammanhängande sommarledighet har man rätt till?,Fyra veckor,semesterpolicy.md,Huvudsemester
+4,Hur många semesterdagar får sparas per år?,Högst fem,semesterpolicy.md,Sparade dagar
+5,Vilken extra ledig dag ger företaget?,Dagen efter Kristi himmelsfärdsdag,semesterpolicy.md,Klämdagar
+6,Vilken tid måste jag senast sjukanmäla mig?,Före 09.00,sjukanmalan.md,Första sjukdagen
+7,När behövs läkarintyg?,Från åttonde sjukdagen,sjukanmalan.md,Läkarintyg
+8,Får jag extra ersättning av företaget vid VAB?,Nej,sjukanmalan.md,Vård av barn
+9,Vad händer efter många sjukfrånvarotillfällen?,HR bokar stödsamtal vid fler än sex på tolv månader,sjukanmalan.md,Rehabilitering
+10,Hur många dagar i veckan får man arbeta hemifrån?,Upp till tre,distansarbete.docx,Omfattning
+11,Vilken dag ska alla vara på kontoret?,Tisdag,distansarbete.docx,Omfattning
+12,Hur stort är bidraget för skärm eller stol?,3000 kronor vartannat år,distansarbete.docx,Utrustning
+13,Får jag jobba från Thailand en månad?,"Nej, endast EU och EES, högst 20 arbetsdagar",distansarbete.docx,Arbete utomlands
+14,Hur långt måste ett lösenord vara?,Minst 14 tecken,it_sakerhet.pdf,Lösenord
+15,Får jag använda mitt eget USB-minne?,Nej,it_sakerhet.pdf,Datorer
+16,Vad gör jag om jag tappar bort datorn?,Rapportera inom en timme till säkerhetsteamet,it_sakerhet.pdf,Incidenter
+17,Får jag klistra in kundkod i en publik AI-tjänst?,Nej,it_sakerhet.pdf,AI-verktyg
+18,Hur länge har jag på mig att registrera ett utlägg?,30 dagar,utlagg_resor.pdf,Utlägg
+19,Vad får ett hotell kosta per natt?,Högst 1600 kronor inklusive frukost,utlagg_resor.pdf,Flyg och hotell
+20,Hur mycket får representation kosta per person?,Högst 400 kronor,utlagg_resor.pdf,Representation
+21,Hur stort är friskvårdsbidraget?,4000 kronor per år,utlagg_resor.pdf,Friskvård
+22,Var och när samlas man första dagen?,09.30 i receptionen på plan 4,onboarding.docx,Första dagen
+23,När ska säkerhetsutbildningen vara gjord?,Senast fredag första veckan,onboarding.docx,Första veckan
+24,Hur lång är provanställningen?,Sex månader,onboarding.docx,Provanställning
+25,Hur stor är utbildningsbudgeten?,15000 kronor per år,onboarding.docx,Kompetensutveckling
+26,"Jag är ny, hur ofta måste jag vara på kontoret?",Minst fyra dagar i veckan i två månader,distansarbete.docx,Omfattning
+27,Vad gäller när jag sitter på ett café med öppet wifi?,VPN ska vara på,it_sakerhet.pdf,Nätverk
+28,Hur lång är uppsägningstiden?,Svaret saknas i dokumenten,,
+29,Har företaget tjänstebil?,Svaret saknas i dokumenten,,
+30,Hur mycket får man i föräldralön?,Svaret saknas i dokumenten,,
